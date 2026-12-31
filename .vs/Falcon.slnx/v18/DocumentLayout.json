@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elkin\\source\\repos\\Falcon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9195EBD3-B63C-41A7-8131-06A2FBBD3911}|Falcon.Tests\\Falcon.Tests.csproj|c:\\users\\elkin\\source\\repos\\falcon\\falcon.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9195EBD3-B63C-41A7-8131-06A2FBBD3911}|Falcon.Tests\\Falcon.Tests.csproj|solutionrelative:falcon.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858E6341-BE34-43A5-B19F-5E908C2262B1}|Falcon.Core\\Falcon.Core.csproj|c:\\users\\elkin\\source\\repos\\falcon\\falcon.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858E6341-BE34-43A5-B19F-5E908C2262B1}|Falcon.Core\\Falcon.Core.csproj|solutionrelative:falcon.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\elkin\\source\\repos\\Falcon\\Falcon.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Falcon.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\elkin\\source\\repos\\Falcon\\Falcon.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Falcon.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T02:15:37.554Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\elkin\\source\\repos\\Falcon\\Falcon.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "Falcon.Core\\Class1.cs",
+              "ToolTip": "C:\\Users\\elkin\\source\\repos\\Falcon\\Falcon.Core\\Class1.cs",
+              "RelativeToolTip": "Falcon.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T02:15:06.482Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

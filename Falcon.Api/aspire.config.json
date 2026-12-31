@@ -1,0 +1,5 @@
+{
+  "appHost": {
+    "path": "Falcon.Api.AppHost/Falcon.Api.AppHost.csproj"
+  }
+}

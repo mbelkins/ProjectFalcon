@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Falcon.Api/Falcon.Api.AppHost/Falcon.Api.AppHost.csproj" Id="60e45652-0db8-4236-85da-efb65c560f11" />
+  <Project Path="Falcon.Api/Falcon.Api.Server/Falcon.Api.Server.csproj" />
+  <Project Path="Falcon.Core/Falcon.Core.csproj" Id="858e6341-be34-43a5-b19f-5e908c2262b1" />
+  <Project Path="Falcon.Tests/Falcon.Tests.csproj" Id="9195ebd3-b63c-41a7-8131-06a2fbbd3911" />
+</Solution>
